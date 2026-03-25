@@ -1,0 +1,7 @@
+PyGithub
+GitPython
+langchain-text-splitters
+google-genai
+chromadb
+ollama
+chainlit
